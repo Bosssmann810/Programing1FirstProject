@@ -1,0 +1,8 @@
+C:\Users\w0522339\OneDrive - Nova Scotia Community College\Desktop\Programing1FirstProject\Programing1FirstProject\bin\Debug\Programing1FirstProject.exe.config
+C:\Users\w0522339\OneDrive - Nova Scotia Community College\Desktop\Programing1FirstProject\Programing1FirstProject\bin\Debug\Programing1FirstProject.exe
+C:\Users\w0522339\OneDrive - Nova Scotia Community College\Desktop\Programing1FirstProject\Programing1FirstProject\bin\Debug\Programing1FirstProject.pdb
+C:\Users\w0522339\OneDrive - Nova Scotia Community College\Desktop\Programing1FirstProject\Programing1FirstProject\obj\Debug\Programing1FirstProject.csproj.AssemblyReference.cache
+C:\Users\w0522339\OneDrive - Nova Scotia Community College\Desktop\Programing1FirstProject\Programing1FirstProject\obj\Debug\Programing1FirstProject.csproj.CoreCompileInputs.cache
+C:\Users\w0522339\OneDrive - Nova Scotia Community College\Desktop\Programing1FirstProject\Programing1FirstProject\obj\Debug\Programing1FirstProject.exe
+C:\Users\w0522339\OneDrive - Nova Scotia Community College\Desktop\Programing1FirstProject\Programing1FirstProject\obj\Debug\Programing1FirstProject.pdb
+C:\Users\w0522339\OneDrive - Nova Scotia Community College\Desktop\Programing1FirstProject\Programing1FirstProject\obj\Debug\Programing1FirstProject.exe.config
